@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160d12">
+<meta name="description" content="জেসানের পক্ষ থেকে আয়িশার জন্য ছোট্ট ভালোবাসার ওয়েবসাইট।">
+<title>জেসান ♡ আয়িশা — আমাদের ছোট্ট চিরকাল</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#160d12;--wine:#4b172b;--rose:#c77b8e;--gold:#d8b77a;--cream:#f8eee7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:'Noto Sans Bengali',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 15%,#59223877,transparent 45%),radial-gradient(ellipse at 85% 75%,#9a684022,transparent 40%),linear-gradient(135deg,#160d12,#211019 55%,#120b10)}
+.serif,h1,h2,h3,.brand{font-family:'Noto Serif Bengali',serif}
+.eyebrow{letter-spacing:.12em;color:var(--gold);font-size:.78rem}
+nav{position:fixed;z-index:5;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:#160d12df;backdrop-filter:blur(14px);border-bottom:1px solid #d8b77a22}
+.brand{letter-spacing:.05em;color:var(--gold);font-weight:600}nav a{color:#f8eee7c9;text-decoration:none;font-size:.82rem;margin-left:20px}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:115px 22px 75px;position:relative}
+.hero:after{content:"";position:absolute;width:min(70vw,620px);aspect-ratio:1;border:1px solid #d8b77a25;border-radius:50%;box-shadow:0 0 0 35px #d8b77a08,0 0 0 70px #d8b77a05;z-index:0}
+.hero-inner{z-index:1;max-width:760px}.monogram{width:76px;height:76px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 25px;color:var(--gold);font:26px 'Noto Serif Bengali';background:#25131d}
+h1{font-size:clamp(2.8rem,9vw,5.8rem);line-height:1.25;font-weight:500;margin:16px 0;color:#fff1e7}h1 span{color:var(--gold);font-style:italic}
+.lead{color:#ead8d2c9;line-height:2;max-width:570px;margin:18px auto 28px}
+.btn{border:1px solid var(--gold);background:linear-gradient(120deg,#9d5b68,#5b263d);color:#fff7ee;border-radius:99px;padding:13px 23px;font-family:inherit;font-size:.9rem;font-weight:600;cursor:pointer;box-shadow:0 10px 35px #0005;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 35px #c77b8e33}
+.music{position:fixed;right:18px;bottom:18px;z-index:8;border:1px solid #d8b77a88;background:#20121bf2;color:var(--cream);padding:12px 17px;border-radius:99px;backdrop-filter:blur(12px);cursor:pointer;font-family:inherit;font-size:.82rem}
+.music:disabled{opacity:.7;cursor:wait}
+section{padding:88px 7vw;max-width:1200px;margin:auto}.section-head{text-align:center;margin-bottom:42px}.section-head h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:500;margin:12px 0}.section-head p{color:#ead8d2b8;line-height:2}
+.story{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.story article{padding:27px 22px;border:1px solid #d8b77a30;border-radius:18px;background:linear-gradient(145deg,#ffffff0b,#ffffff03);text-align:center}.num{font:2.3rem 'Noto Serif Bengali';color:var(--gold)}.story h3{font-size:1.2rem;font-weight:500}.story p{font-size:.9rem;line-height:1.9;color:#ead8d2b8}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.photo{overflow:hidden;border-radius:16px;border:1px solid #d8b77a55;background:#281721;aspect-ratio:4/5}.photo:nth-child(2),.photo:nth-child(5){transform:translateY(22px)}.photo img{width:100%;height:100%;object-fit:cover;transition:transform .7s;display:block}.photo:hover img{transform:scale(1.06)}
+.quote{max-width:800px;margin:0 auto;text-align:center;border-top:1px solid #d8b77a44;border-bottom:1px solid #d8b77a44;padding:45px 18px}.quote blockquote{font:clamp(1.35rem,4vw,2.35rem)/1.7 'Noto Serif Bengali';margin:0}.quote p{color:var(--gold);letter-spacing:.08em;font-size:.8rem;margin-top:20px}
+.final{text-align:center;padding-bottom:120px}.final h2{font-size:clamp(2.2rem,7vw,4.5rem);font-weight:500;line-height:1.5}.final p{color:#ead8d2c9;line-height:2}
+.hidden{display:none!important}footer{text-align:center;padding:25px;color:#ead8d277;font-size:.78rem;border-top:1px solid #d8b77a22}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.heart{position:absolute;bottom:-30px;color:#c77b8e99;animation:rise 9s linear infinite}@keyframes rise{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media(max-width:700px){nav{padding:14px 4vw}nav a{margin-left:10px;font-size:.72rem}.story{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr);gap:9px}.photo:nth-child(2),.photo:nth-child(5){transform:none}section{padding:68px 5vw}.hero:after{width:85vw}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+<nav><div class="brand">জেসান <span style="color:#c77b8e">♡</span> আয়িশা</div><div><a href="#story">আমাদের গল্প</a><a href="#memories">স্মৃতিগুলো</a></div></nav>
+
+<!-- গান চালু করতে নিচের বাটনে চাপ দাও। MP3 আগে, M4A বিকল্প হিসেবে রাখা হয়েছে। -->
+<audio id="song" loop preload="auto">
+  <source src="assets/our-song.mp3" type="audio/mpeg">
+  <source src="assets/our-song.m4a" type="audio/mp4">
+  তোমার ব্রাউজার অডিও চালাতে পারছে না।
+</audio>
+<button class="music" id="musicBtn" type="button">♫ আমাদের গান চালাও</button>
+
+<main>
+<header class="hero" id="home"><div class="hero-inner">
+<div class="monogram">জে<span style="color:#c77b8e">♥</span>আ</div>
+<div class="eyebrow">শুধু আমাদের দুজনের ছোট্ট পৃথিবী</div>
+<h1>প্রিয় <span>আয়িশা</span>,</h1>
+<p class="lead">কিছু মানুষ সাধারণ দিনকেও অসাধারণ করে তোলে। তুমি আমার কাছে ঠিক তেমনই একজন। আমাদের ছোট ছোট মুহূর্ত আর ভালোবাসার গল্প নিয়েই এই আয়োজন।</p>
+<button class="btn" id="begin" type="button">আমাদের গল্প শুরু হোক ♡</button>
+</div></header>
+
+<section id="story"><div class="section-head"><div class="eyebrow">প্রথম অধ্যায় · আমরা</div><h2 class="serif">একটি সুন্দর শুরু</h2><p>প্রতিটি ভালোবাসার গল্পের নিজস্ব ছন্দ থাকে। আমাদের গল্পে আছে তোমার হাসি, আমার প্রিয় স্মৃতি, আর সামনে অপেক্ষা করে থাকা অসংখ্য সুন্দর মুহূর্ত।</p></div>
+<div class="story">
+<article><div class="num">০১</div><h3>প্রথম পরিচয়</h3><p>একটি ছোট্ট মুহূর্ত, যেটি ধীরে ধীরে হয়ে উঠেছে আমাদের সুন্দর গল্পের শুরু।</p></article>
+<article><div class="num">০২</div><h3>আমার প্রিয় মানুষ</h3><p>তোমার সঙ্গে কাটানো নীরব সময়টুকুও আমার কাছে ভীষণ প্রিয় স্মৃতি।</p></article>
+<article><div class="num">০৩</div><h3>এখনো অনেক বাকি</h3><p>আমাদের গল্প এখানেই শেষ নয়। সামনে একসঙ্গে তৈরি করার মতো অনেক স্মৃতি বাকি।</p></article>
+</div></section>
+
+<section id="memories"><div class="section-head"><div class="eyebrow">দ্বিতীয় অধ্যায় · আমাদের মুহূর্ত</div><h2 class="serif">স্মৃতির অ্যালবাম</h2><p>ছয়টি ছবি, অথচ অনুভূতি অসংখ্য। প্রতিটি ছবিতে লুকিয়ে আছে আমাদের গল্পের একেকটি অংশ।</p></div>
+<div class="gallery">
+<div class="photo"><img src="assets/memory-1.webp" alt="জেসান ও আয়িশার একসঙ্গে তোলা ছবি" loading="lazy"></div>
+<div class="photo"><img src="assets/memory-2.webp" alt="জেসান ও আয়িশার একে অপরের দিকে তাকিয়ে থাকা মুহূর্ত" loading="lazy"></div>
+<div class="photo"><img src="assets/memory-3.webp" alt="জেসান ও আয়িশার কাছের একটি মুহূর্ত" loading="lazy"></div>
+<div class="photo"><img src="assets/memory-4.webp" alt="দুজনের হাত ধরে থাকা স্মৃতি" loading="lazy"></div>
+<div class="photo"><img src="assets/memory-5.webp" alt="সূর্যাস্তে জেসান ও আয়িশা" loading="lazy"></div>
+<div class="photo"><img src="assets/memory-6.webp" alt="জেসান ও আয়িশার সুন্দর একটি মুহূর্ত" loading="lazy"></div>
+</div></section>
+
+<section><div class="quote"><blockquote>“পৃথিবী বদলে গেলেও, প্রতিটি নতুন দিনে আমি তোমাকেই বেছে নিতে চাই।”</blockquote><p>ভালোবাসা দিয়ে, জেসান</p></div></section>
+
+<section class="final" id="surprise"><div class="eyebrow">শেষ অধ্যায় · শুধু তোমার জন্য</div>
+<h2 class="serif">আয়িশা, তুমি আমার সবচেয়ে প্রিয় <span style="color:var(--gold);font-style:italic">অনুভূতি</span>।</h2>
+<p>আমার জীবনের অংশ হওয়ার জন্য তোমাকে ধন্যবাদ।<br>সামনে থাকুক আরও অনেক সূর্যাস্ত, হাসি, হাত ধরে হাঁটা আর সুন্দর স্মৃতি।</p>
+<div style="color:var(--gold);font:1.8rem 'Noto Serif Bengali';margin:25px">জেসান <span style="color:#c77b8e">♡</span> আয়িশা</div>
+<button class="btn" id="loveBtn" type="button">তোমার জন্য ছোট্ট একটি চমক ♥</button>
+<p id="surpriseText" class="hidden" style="color:var(--gold);font:1.35rem 'Noto Serif Bengali';margin-top:22px">আয়িশা, তোমাকে অনেক ভালোবাসি। আজ, আগামীকাল, সবসময়। ♡</p>
+</section>
+</main>
+<footer>আয়িশার জন্য ভালোবাসা দিয়ে তৈরি · জেসান ♡</footer>
+
+<script>
+const song = document.getElementById('song');
+const musicBtn = document.getElementById('musicBtn');
+let musicStarted = false;
+
+musicBtn.addEventListener('click', async () => {
+  if (song.paused) {
+    musicBtn.disabled = true;
+    musicBtn.textContent = '♫ গান লোড হচ্ছে...';
+    try {
+      await song.play();
+      musicStarted = true;
+      musicBtn.textContent = 'Ⅱ গান থামাও';
+    } catch (error) {
+      musicBtn.textContent = 'আবার চাপ দিয়ে গান চালাও ♫';
+      console.error('Audio playback failed:', error);
+    } finally {
+      musicBtn.disabled = false;
+    }
+  } else {
+    song.pause();
+    musicBtn.textContent = '♫ আবার গান চালাও';
+  }
+});
+song.addEventListener('ended', () => { musicBtn.textContent = '♫ আবার গান চালাও'; });
+song.addEventListener('error', () => {
+  musicBtn.textContent = 'গান চালু হচ্ছে না — ফাইলগুলো যাচাই করো';
+  console.error('Audio file could not be loaded. Check assets/our-song.mp3 and assets/our-song.m4a.');
+});
+document.getElementById('begin').addEventListener('click', () => {
+  document.getElementById('story').scrollIntoView({behavior:'smooth'});
+});
+document.getElementById('loveBtn').addEventListener('click', () => {
+  document.getElementById('surpriseText').classList.remove('hidden');
+});
+const holder = document.getElementById('hearts');
+for (let i=0; i<16; i++) {
+  const heart = document.createElement('span');
+  heart.className = 'heart';
+  heart.textContent = '♥';
+  heart.style.left = (Math.random()*100)+'%';
+  heart.style.animationDelay = (Math.random()*9)+'s';
+  heart.style.fontSize = (10+Math.random()*16)+'px';
+  holder.appendChild(heart);
+}
+</script>
+</body></html>
